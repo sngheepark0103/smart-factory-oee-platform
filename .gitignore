@@ -1,0 +1,30 @@
+# Local reference / private datasets & notes (never commit)
+reference/
+.reference/
+
+# Private portfolio / personal documents
+docs/Portfolio_*.pdf
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.local
+
+# Trained model artifacts / large local data
+models/*.pkl
+models/*.pt
+models/*.onnx
+data/raw/
+data/processed/
+
