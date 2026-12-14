@@ -116,17 +116,17 @@ combined_alert = rule_alert or stat_alert
 ## Scenarios (Interactive)
 
 ### Timely Response 
-📊 [View Timeline](https://99Mia.github.io/smart-factory-oee-platform/toolchange_s01_timeline.html)
+📊 [View Timeline](https://sngheepark0103.github.io/smart-factory-oee-platform/toolchange_s01_timeline.html)
 📓 [State Reconstruction Notebook](notebooks/analytics/state_timeline_s01.ipynb)
 
 ### Delayed Response 
-📊 [View Timeline](https://99Mia.github.io/smart-factory-oee-platform/tooldelay_s02_timeline.html) 
+📊 [View Timeline](https://sngheepark0103.github.io/smart-factory-oee-platform/tooldelay_s02_timeline.html) 
 📓 [State Reconstruction Notebook](notebooks/analytics/state_timeline_s02.ipynb)
 
 
 ### Line Jam 
-📊 [CNC Timeline](https://99Mia.github.io/smart-factory-oee-platform/cnc_line_jam_timeline_03.html) 
-📊 [Conveyor Timeline](https://99Mia.github.io/smart-factory-oee-platform/conveyor_line_jam_03_timeline.html)
+📊 [CNC Timeline](https://sngheepark0103.github.io/smart-factory-oee-platform/cnc_line_jam_timeline_03.html) 
+📊 [Conveyor Timeline](https://sngheepark0103.github.io/smart-factory-oee-platform/conveyor_line_jam_03_timeline.html)
 📓 [State Reconstruction Notebook](notebooks/analytics/state_timeline_s03.ipynb)
 
 ---
