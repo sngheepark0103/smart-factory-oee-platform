@@ -31,6 +31,7 @@ def test_timestamp_normalized_to_utc() -> None:
         durationSec=150,
     )
     assert ev.timestamp == datetime(2026, 3, 3, 8, 0, 0, tzinfo=timezone.utc)
+    assert ev.timestamp.tzinfo == timezone.utc
     assert ev.equipment_id == "CNC_01"
     assert ev.event_type == EventType.STATE_TRANSITION
 
